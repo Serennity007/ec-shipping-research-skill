@@ -3,7 +3,7 @@
 整理日期：2026-10-25。以下为官方研究/产品入口和历史资料；脚本不从这些页面自动取数。
 
 - [INE 集运指数产品入口](https://www.ine.cn/products/futures/index_f/ec_f/)
-- [上海航运交易所指数入口](https://www.sse.net.cn/indices/)
+- [上海航运交易所指数查询入口（SCFIS 上海出口集装箱结算运价指数）](https://www.sse.net.cn/index/singleIndex?indexType=scfis)（2026-11-30 核验可访问，HTTP 200）
 - [UNCTAD Review of Maritime Transport 2025](https://unctad.org/system/files/official-document/rmt2025_en.pdf)
 - [IMF PortWatch](https://portwatch.imf.org/)
 
